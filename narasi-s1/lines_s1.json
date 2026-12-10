@@ -1,0 +1,1690 @@
+[
+ {
+  "id": "s1e01_01",
+  "episode": 1,
+  "line": 1,
+  "time": 6.25,
+  "text": "Kota Garis. A city drawn on paper, where every accessory holds a drop of soul ink.",
+  "tagged": "[calm] Kota Garis. A city drawn on paper, where every accessory holds a drop of soul ink."
+ },
+ {
+  "id": "s1e01_02",
+  "episode": 1,
+  "line": 2,
+  "time": 11.25,
+  "text": "Every morning, Jimmy ate at Mimi's. Every morning was peaceful.",
+  "tagged": "[calm] Every morning, Jimmy ate at Mimi's. Every morning was peaceful."
+ },
+ {
+  "id": "s1e01_03",
+  "episode": 1,
+  "line": 3,
+  "time": 16.75,
+  "text": "Until this one.",
+  "tagged": "[dramatic] Until this one."
+ },
+ {
+  "id": "s1e01_04",
+  "episode": 1,
+  "line": 4,
+  "time": 61.35,
+  "text": "A gold armband. The mark of Raja Coret's gang.",
+  "tagged": "[calm] A gold armband. The mark of Raja Coret's gang."
+ },
+ {
+  "id": "s1e01_05",
+  "episode": 1,
+  "line": 5,
+  "time": 67.25,
+  "text": "High above the rooftops, someone had been watching.",
+  "tagged": "[mysterious] High above the rooftops, someone had been watching."
+ },
+ {
+  "id": "s1e02_01",
+  "episode": 2,
+  "line": 1,
+  "time": 14.45,
+  "text": "The stall stood again. Patched, crooked, but standing.",
+  "tagged": "[calm] The stall stood again. Patched, crooked, but standing."
+ },
+ {
+  "id": "s1e02_02",
+  "episode": 2,
+  "line": 2,
+  "time": 25.25,
+  "text": "A letter. From Raja Coret himself.",
+  "tagged": "[calm] A letter. From Raja Coret himself."
+ },
+ {
+  "id": "s1e02_03",
+  "episode": 2,
+  "line": 3,
+  "time": 30.25,
+  "text": "One thousand ink coins in thirty days, or the stall would be erased.",
+  "tagged": "[sad] One thousand ink coins in thirty days, or the stall would be erased."
+ },
+ {
+  "id": "s1e02_04",
+  "episode": 2,
+  "line": 4,
+  "time": 36.3,
+  "text": "Mimi had twelve.",
+  "tagged": "[sad] Mimi had twelve."
+ },
+ {
+  "id": "s1e02_05",
+  "episode": 2,
+  "line": 5,
+  "time": 44.05,
+  "text": "Fists could not pay a debt.",
+  "tagged": "[sad] Fists could not pay a debt."
+ },
+ {
+  "id": "s1e02_06",
+  "episode": 2,
+  "line": 6,
+  "time": 52.05,
+  "text": "The Kota Garis Tournament. Grand prize: one thousand ink coins.",
+  "tagged": "[calm] The Kota Garis Tournament. Grand prize: one thousand ink coins."
+ },
+ {
+  "id": "s1e02_07",
+  "episode": 2,
+  "line": 7,
+  "time": 56.45,
+  "text": "Exactly the amount. And the champion was Raja Coret.",
+  "tagged": "[calm] Exactly the amount. And the champion was Raja Coret."
+ },
+ {
+  "id": "s1e02_08",
+  "episode": 2,
+  "line": 8,
+  "time": 71.95,
+  "text": "Now he knew where the money was.",
+  "tagged": "[calm] Now he knew where the money was."
+ },
+ {
+  "id": "s1e02_09",
+  "episode": 2,
+  "line": 9,
+  "time": 75.75,
+  "text": "He would win it. For Mimi.",
+  "tagged": "[calm] He would win it. For Mimi."
+ },
+ {
+  "id": "s1e02_10",
+  "episode": 2,
+  "line": 10,
+  "time": 78.3,
+  "text": "In the palace, someone heard about a boy with a red scarf.",
+  "tagged": "[mysterious] In the palace, someone heard about a boy with a red scarf."
+ },
+ {
+  "id": "s1e03_01",
+  "episode": 3,
+  "line": 1,
+  "time": 14.45,
+  "text": "A tournament needs a team. Jimmy knew exactly who to ask.",
+  "tagged": "[calm] A tournament needs a team. Jimmy knew exactly who to ask."
+ },
+ {
+  "id": "s1e03_02",
+  "episode": 3,
+  "line": 2,
+  "time": 21.05,
+  "text": "Bento. The best staff in the city. Usually asleep.",
+  "tagged": "[amused] Bento. The best staff in the city. Usually asleep."
+ },
+ {
+  "id": "s1e03_03",
+  "episode": 3,
+  "line": 3,
+  "time": 25.65,
+  "text": "Lili. The fastest acrobat in town. Never misses a chance to show off.",
+  "tagged": "[amused] Lili. The fastest acrobat in town. Never misses a chance to show off."
+ },
+ {
+  "id": "s1e03_04",
+  "episode": 3,
+  "line": 4,
+  "time": 31.65,
+  "text": "Dodo. Inventor. His gadgets worked. Some of the time.",
+  "tagged": "[amused] Dodo. Inventor. His gadgets worked. Some of the time."
+ },
+ {
+  "id": "s1e03_05",
+  "episode": 3,
+  "line": 5,
+  "time": 40.25,
+  "text": "Gorbo. Strongest arms. Not the strongest head.",
+  "tagged": "[amused] Gorbo. Strongest arms. Not the strongest head."
+ },
+ {
+  "id": "s1e03_06",
+  "episode": 3,
+  "line": 6,
+  "time": 43.05,
+  "text": "Five fighters. Five lines. One team.",
+  "tagged": "[warm] Five fighters. Five lines. One team."
+ },
+ {
+  "id": "s1e03_07",
+  "episode": 3,
+  "line": 7,
+  "time": 66.95,
+  "text": "The first training did not go well.",
+  "tagged": "[amused] The first training did not go well."
+ },
+ {
+  "id": "s1e03_08",
+  "episode": 3,
+  "line": 8,
+  "time": 71.75,
+  "text": "It was a terrible start. But it was a start.",
+  "tagged": "[calm] It was a terrible start. But it was a start."
+ },
+ {
+  "id": "s1e03_09",
+  "episode": 3,
+  "line": 9,
+  "time": 79.45,
+  "text": "Someone faster had been watching.",
+  "tagged": "[mysterious] Someone faster had been watching."
+ },
+ {
+  "id": "s1e04_01",
+  "episode": 4,
+  "line": 1,
+  "time": 13.95,
+  "text": "The Tournament Hall. Every fighter in Kota Garis came to sign up.",
+  "tagged": "[calm] The Tournament Hall. Every fighter in Kota Garis came to sign up."
+ },
+ {
+  "id": "s1e04_02",
+  "episode": 4,
+  "line": 2,
+  "time": 18.35,
+  "text": "The referee, Wasit Bip, stamped every form. And whistled at everything.",
+  "tagged": "[amused] The referee, Wasit Bip, stamped every form. And whistled at everything."
+ },
+ {
+  "id": "s1e04_03",
+  "episode": 4,
+  "line": 3,
+  "time": 31.15,
+  "text": "Kilat. The fastest feet in the city. He called them failed doodles.",
+  "tagged": "[amused] Kilat. The fastest feet in the city. He called them failed doodles."
+ },
+ {
+  "id": "s1e04_04",
+  "episode": 4,
+  "line": 4,
+  "time": 42.95,
+  "text": "Neither of them backed down.",
+  "tagged": "[calm] Neither of them backed down."
+ },
+ {
+  "id": "s1e04_05",
+  "episode": 4,
+  "line": 5,
+  "time": 52.5,
+  "text": "Rule one of the tournament: no fighting before the tournament.",
+  "tagged": "[calm] Rule one of the tournament: no fighting before the tournament."
+ },
+ {
+  "id": "s1e04_06",
+  "episode": 4,
+  "line": 6,
+  "time": 60.7,
+  "text": "If both kept winning, Jimmy and Kilat would meet in round two.",
+  "tagged": "[calm] If both kept winning, Jimmy and Kilat would meet in round two."
+ },
+ {
+  "id": "s1e04_07",
+  "episode": 4,
+  "line": 7,
+  "time": 66.3,
+  "text": "Kilat was gone before anyone could answer.",
+  "tagged": "[calm] Kilat was gone before anyone could answer."
+ },
+ {
+  "id": "s1e04_08",
+  "episode": 4,
+  "line": 8,
+  "time": 69.9,
+  "text": "Five lines on the bracket. Seven days to the qualifiers.",
+  "tagged": "[calm] Five lines on the bracket. Seven days to the qualifiers."
+ },
+ {
+  "id": "s1e04_09",
+  "episode": 4,
+  "line": 9,
+  "time": 76.3,
+  "text": "Someone else was reading the bracket, too.",
+  "tagged": "[mysterious] Someone else was reading the bracket, too."
+ },
+ {
+  "id": "s1e05_01",
+  "episode": 5,
+  "line": 1,
+  "time": 12.65,
+  "text": "The Kota Garis Tournament. Win it, and Mimi's stall is saved.",
+  "tagged": "[warm] The Kota Garis Tournament. Win it, and Mimi's stall is saved."
+ },
+ {
+  "id": "s1e05_02",
+  "episode": 5,
+  "line": 2,
+  "time": 19.5,
+  "text": "Round one. Gorbo, against Gondo the giant.",
+  "tagged": "[calm] Round one. Gorbo, against Gondo the giant."
+ },
+ {
+  "id": "s1e05_03",
+  "episode": 5,
+  "line": 3,
+  "time": 36.75,
+  "text": "Gondo had never been knocked down.",
+  "tagged": "[serious] Gondo had never been knocked down."
+ },
+ {
+  "id": "s1e05_04",
+  "episode": 5,
+  "line": 4,
+  "time": 42.35,
+  "text": "Gorbo was not the strongest. He was not the fastest.",
+  "tagged": "[calm] Gorbo was not the strongest. He was not the fastest."
+ },
+ {
+  "id": "s1e05_05",
+  "episode": 5,
+  "line": 5,
+  "time": 48.35,
+  "text": "But he had something no one else had.",
+  "tagged": "[dramatic] But he had something no one else had."
+ },
+ {
+  "id": "s1e05_06",
+  "episode": 5,
+  "line": 6,
+  "time": 65.65,
+  "text": "Gorbo wins. Not with strength. With stars.",
+  "tagged": "[amused] Gorbo wins. Not with strength. With stars."
+ },
+ {
+  "id": "s1e05_07",
+  "episode": 5,
+  "line": 7,
+  "time": 73.65,
+  "text": "Across the city, Lili's next opponent was already watching.",
+  "tagged": "[mysterious] Across the city, Lili's next opponent was already watching."
+ },
+ {
+  "id": "s1e06_01",
+  "episode": 6,
+  "line": 1,
+  "time": 14.65,
+  "text": "Round two. Lili, the fastest acrobat in Kota Garis.",
+  "tagged": "[calm] Round two. Lili, the fastest acrobat in Kota Garis."
+ },
+ {
+  "id": "s1e06_02",
+  "episode": 6,
+  "line": 2,
+  "time": 20.05,
+  "text": "Everyone said she spent too much time showing off.",
+  "tagged": "[amused] Everyone said she spent too much time showing off."
+ },
+ {
+  "id": "s1e06_03",
+  "episode": 6,
+  "line": 3,
+  "time": 37.0,
+  "text": "A fighter made of shadow. Three of him. Or none.",
+  "tagged": "[calm] A fighter made of shadow. Three of him. Or none."
+ },
+ {
+  "id": "s1e06_04",
+  "episode": 6,
+  "line": 4,
+  "time": 46.35,
+  "text": "Everyone thought her flips were just for show.",
+  "tagged": "[calm] Everyone thought her flips were just for show."
+ },
+ {
+  "id": "s1e06_05",
+  "episode": 6,
+  "line": 5,
+  "time": 50.95,
+  "text": "They were not.",
+  "tagged": "[dramatic] They were not."
+ },
+ {
+  "id": "s1e06_06",
+  "episode": 6,
+  "line": 6,
+  "time": 63.1,
+  "text": "Under the shadow, a gold armband. Raja Coret's man.",
+  "tagged": "[calm] Under the shadow, a gold armband. Raja Coret's man."
+ },
+ {
+  "id": "s1e06_07",
+  "episode": 6,
+  "line": 7,
+  "time": 78.5,
+  "text": "Tomorrow, Bento fights. If he can stay awake.",
+  "tagged": "[amused] Tomorrow, Bento fights. If he can stay awake."
+ },
+ {
+  "id": "s1e07_01",
+  "episode": 7,
+  "line": 1,
+  "time": 13.75,
+  "text": "Round three. Bento, the team's strategist. Calm. Always calm.",
+  "tagged": "[calm] Round three. Bento, the team's strategist. Calm. Always calm."
+ },
+ {
+  "id": "s1e07_02",
+  "episode": 7,
+  "line": 2,
+  "time": 20.55,
+  "text": "Maybe a little too calm.",
+  "tagged": "[amused] Maybe a little too calm."
+ },
+ {
+  "id": "s1e07_03",
+  "episode": 7,
+  "line": 3,
+  "time": 33.25,
+  "text": "Asleep. In the middle of the arena.",
+  "tagged": "[amused] Asleep. In the middle of the arena."
+ },
+ {
+  "id": "s1e07_04",
+  "episode": 7,
+  "line": 4,
+  "time": 43.9,
+  "text": "His friends panicked. Bento was dreaming.",
+  "tagged": "[amused] His friends panicked. Bento was dreaming."
+ },
+ {
+  "id": "s1e07_05",
+  "episode": 7,
+  "line": 5,
+  "time": 54.15,
+  "text": "Nobody cheered. They just stared.",
+  "tagged": "[amused] Nobody cheered. They just stared."
+ },
+ {
+  "id": "s1e07_06",
+  "episode": 7,
+  "line": 6,
+  "time": 62.35,
+  "text": "Bento won. He never even woke up.",
+  "tagged": "[amused] Bento won. He never even woke up."
+ },
+ {
+  "id": "s1e07_07",
+  "episode": 7,
+  "line": 7,
+  "time": 76.55,
+  "text": "Next round belongs to Dodo. His gadgets almost never work.",
+  "tagged": "[amused] Next round belongs to Dodo. His gadgets almost never work."
+ },
+ {
+  "id": "s1e08_01",
+  "episode": 8,
+  "line": 1,
+  "time": 13.7,
+  "text": "Round two of the Kota Garis Tournament. Dodo versus Palu, the hammer of the east.",
+  "tagged": "[calm] Round two of the Kota Garis Tournament. Dodo versus Palu, the hammer of the east."
+ },
+ {
+  "id": "s1e08_02",
+  "episode": 8,
+  "line": 2,
+  "time": 22.25,
+  "text": "Dodo had a plan. Dodo always had a plan.",
+  "tagged": "[calm] Dodo had a plan. Dodo always had a plan."
+ },
+ {
+  "id": "s1e08_03",
+  "episode": 8,
+  "line": 3,
+  "time": 36.45,
+  "text": "Palu hit like a falling wall.",
+  "tagged": "[serious] Palu hit like a falling wall."
+ },
+ {
+  "id": "s1e08_04",
+  "episode": 8,
+  "line": 4,
+  "time": 39.45,
+  "text": "The gadget was broken. But broken things can still go boom.",
+  "tagged": "[amused] The gadget was broken. But broken things can still go boom."
+ },
+ {
+  "id": "s1e08_05",
+  "episode": 8,
+  "line": 5,
+  "time": 53.15,
+  "text": "Out of the ring. The broken gadget won the match.",
+  "tagged": "[calm] Out of the ring. The broken gadget won the match."
+ },
+ {
+  "id": "s1e08_06",
+  "episode": 8,
+  "line": 6,
+  "time": 60.15,
+  "text": "Even Dodo didn't know how it worked.",
+  "tagged": "[amused] Even Dodo didn't know how it worked."
+ },
+ {
+  "id": "s1e08_07",
+  "episode": 8,
+  "line": 7,
+  "time": 66.95,
+  "text": "High in the stands, the fastest stickman in Kota Garis was watching.",
+  "tagged": "[mysterious] High in the stands, the fastest stickman in Kota Garis was watching."
+ },
+ {
+  "id": "s1e09_01",
+  "episode": 9,
+  "line": 1,
+  "time": 12.9,
+  "text": "Quarterfinal. Jimmy against Kilat, the fastest feet in Kota Garis.",
+  "tagged": "[calm] Quarterfinal. Jimmy against Kilat, the fastest feet in Kota Garis."
+ },
+ {
+  "id": "s1e09_02",
+  "episode": 9,
+  "line": 2,
+  "time": 20.75,
+  "text": "And then... it began.",
+  "tagged": "[dramatic] And then... it began."
+ },
+ {
+  "id": "s1e09_03",
+  "episode": 9,
+  "line": 3,
+  "time": 27.9,
+  "text": "Kilat was too fast to see. Jimmy couldn't land a single punch.",
+  "tagged": "[calm] Kilat was too fast to see. Jimmy couldn't land a single punch."
+ },
+ {
+  "id": "s1e09_04",
+  "episode": 9,
+  "line": 4,
+  "time": 38.45,
+  "text": "So Jimmy stopped looking. He listened.",
+  "tagged": "[calm] So Jimmy stopped looking. He listened."
+ },
+ {
+  "id": "s1e09_05",
+  "episode": 9,
+  "line": 5,
+  "time": 47.2,
+  "text": "Faster. And faster.",
+  "tagged": "[calm] Faster. And faster."
+ },
+ {
+  "id": "s1e09_06",
+  "episode": 9,
+  "line": 6,
+  "time": 51.15,
+  "text": "Steam Fist... against Lightning Step.",
+  "tagged": "[dramatic] Steam Fist... against Lightning Step."
+ },
+ {
+  "id": "s1e09_07",
+  "episode": 9,
+  "line": 7,
+  "time": 60.45,
+  "text": "One step. Jimmy lost by a single step.",
+  "tagged": "[sad] One step. Jimmy lost by a single step."
+ },
+ {
+  "id": "s1e09_08",
+  "episode": 9,
+  "line": 8,
+  "time": 66.05,
+  "text": "And for the first time, Kilat offered his hand.",
+  "tagged": "[warm] And for the first time, Kilat offered his hand."
+ },
+ {
+  "id": "s1e09_09",
+  "episode": 9,
+  "line": 9,
+  "time": 75.05,
+  "text": "But one door was still open. And it opened tonight.",
+  "tagged": "[mysterious] But one door was still open. And it opened tonight."
+ },
+ {
+  "id": "s1e10_01",
+  "episode": 10,
+  "line": 1,
+  "time": 12.9,
+  "text": "The second chance bracket. Three fights. One night. No rest.",
+  "tagged": "[calm] The second chance bracket. Three fights. One night. No rest."
+ },
+ {
+  "id": "s1e10_02",
+  "episode": 10,
+  "line": 2,
+  "time": 19.8,
+  "text": "Fight one.",
+  "tagged": "[dramatic] Fight one."
+ },
+ {
+  "id": "s1e10_03",
+  "episode": 10,
+  "line": 3,
+  "time": 32.5,
+  "text": "One.",
+  "tagged": "[dramatic] One."
+ },
+ {
+  "id": "s1e10_04",
+  "episode": 10,
+  "line": 4,
+  "time": 35.5,
+  "text": "Fight two. Palu was back for another round.",
+  "tagged": "[calm] Fight two. Palu was back for another round."
+ },
+ {
+  "id": "s1e10_05",
+  "episode": 10,
+  "line": 5,
+  "time": 45.65,
+  "text": "Two. His legs were shaking.",
+  "tagged": "[calm] Two. His legs were shaking."
+ },
+ {
+  "id": "s1e10_06",
+  "episode": 10,
+  "line": 6,
+  "time": 48.4,
+  "text": "Fight three. The biggest stickman Jimmy had ever seen.",
+  "tagged": "[calm] Fight three. The biggest stickman Jimmy had ever seen."
+ },
+ {
+  "id": "s1e10_07",
+  "episode": 10,
+  "line": 7,
+  "time": 55.8,
+  "text": "Then he heard them. Mimi. His friends. The whole warung.",
+  "tagged": "[warm] Then he heard them. Mimi. His friends. The whole warung."
+ },
+ {
+  "id": "s1e10_08",
+  "episode": 10,
+  "line": 8,
+  "time": 64.1,
+  "text": "Three.",
+  "tagged": "[dramatic] Three."
+ },
+ {
+  "id": "s1e10_09",
+  "episode": 10,
+  "line": 9,
+  "time": 67.9,
+  "text": "Three wins in one night. Jimmy was back in the tournament.",
+  "tagged": "[warm] Three wins in one night. Jimmy was back in the tournament."
+ },
+ {
+  "id": "s1e10_10",
+  "episode": 10,
+  "line": 10,
+  "time": 74.95,
+  "text": "From the royal box, the champion was smiling.",
+  "tagged": "[mysterious] From the royal box, the champion was smiling."
+ },
+ {
+  "id": "s1e10_11",
+  "episode": 10,
+  "line": 11,
+  "time": 79.15,
+  "text": "And his crown was glowing.",
+  "tagged": "[serious] And his crown was glowing."
+ },
+ {
+  "id": "s1e11_01",
+  "episode": 11,
+  "line": 1,
+  "time": 14.65,
+  "text": "Semifinal day. Raja Coret had not lost a fight in ten years.",
+  "tagged": "[serious] Semifinal day. Raja Coret had not lost a fight in ten years."
+ },
+ {
+  "id": "s1e11_02",
+  "episode": 11,
+  "line": 2,
+  "time": 19.65,
+  "text": "His opponent: Layang, the fastest fists in the east.",
+  "tagged": "[calm] His opponent: Layang, the fastest fists in the east."
+ },
+ {
+  "id": "s1e11_03",
+  "episode": 11,
+  "line": 3,
+  "time": 21.85,
+  "text": "Dodo had brought a new gadget. An ink meter. Just for fun.",
+  "tagged": "[amused] Dodo had brought a new gadget. An ink meter. Just for fun."
+ },
+ {
+  "id": "s1e11_04",
+  "episode": 11,
+  "line": 4,
+  "time": 28.8,
+  "text": "Layang was fast. But every hit made him weaker.",
+  "tagged": "[calm] Layang was fast. But every hit made him weaker."
+ },
+ {
+  "id": "s1e11_05",
+  "episode": 11,
+  "line": 5,
+  "time": 36.15,
+  "text": "One finger. That was all it took.",
+  "tagged": "[calm] One finger. That was all it took."
+ },
+ {
+  "id": "s1e11_06",
+  "episode": 11,
+  "line": 6,
+  "time": 41.8,
+  "text": "Then the needle went wild.",
+  "tagged": "[calm] Then the needle went wild."
+ },
+ {
+  "id": "s1e11_07",
+  "episode": 11,
+  "line": 7,
+  "time": 44.15,
+  "text": "Through his goggles, Dodo saw it.",
+  "tagged": "[calm] Through his goggles, Dodo saw it."
+ },
+ {
+  "id": "s1e11_08",
+  "episode": 11,
+  "line": 8,
+  "time": 46.35,
+  "text": "The crown was drinking soul ink.",
+  "tagged": "[serious] The crown was drinking soul ink."
+ },
+ {
+  "id": "s1e11_09",
+  "episode": 11,
+  "line": 9,
+  "time": 49.35,
+  "text": "Someone had to tell the referee.",
+  "tagged": "[serious] Someone had to tell the referee."
+ },
+ {
+  "id": "s1e11_10",
+  "episode": 11,
+  "line": 10,
+  "time": 53.75,
+  "text": "Dodo showed Wasit Bip everything.",
+  "tagged": "[calm] Dodo showed Wasit Bip everything."
+ },
+ {
+  "id": "s1e11_11",
+  "episode": 11,
+  "line": 11,
+  "time": 57.55,
+  "text": "Wasit Bip did not believe a word.",
+  "tagged": "[sad] Wasit Bip did not believe a word."
+ },
+ {
+  "id": "s1e11_12",
+  "episode": 11,
+  "line": 12,
+  "time": 64.95,
+  "text": "Yellow card. For Jimmy.",
+  "tagged": "[sad] Yellow card. For Jimmy."
+ },
+ {
+  "id": "s1e11_13",
+  "episode": 11,
+  "line": 13,
+  "time": 68.55,
+  "text": "Layang's arm guards never got their color back.",
+  "tagged": "[sad] Layang's arm guards never got their color back."
+ },
+ {
+  "id": "s1e11_14",
+  "episode": 11,
+  "line": 14,
+  "time": 72.3,
+  "text": "The crown was stealing. And no one believed them.",
+  "tagged": "[sad] The crown was stealing. And no one believed them."
+ },
+ {
+  "id": "s1e11_15",
+  "episode": 11,
+  "line": 15,
+  "time": 76.3,
+  "text": "That night, someone slipped into the fighters' room.",
+  "tagged": "[mysterious] That night, someone slipped into the fighters' room."
+ },
+ {
+  "id": "s1e11_16",
+  "episode": 11,
+  "line": 16,
+  "time": 79.35,
+  "text": "And went straight for Kilat's shoes.",
+  "tagged": "[mysterious] And went straight for Kilat's shoes."
+ },
+ {
+  "id": "s1e12_01",
+  "episode": 12,
+  "line": 1,
+  "time": 14.8,
+  "text": "Quarterfinal. Kilat, the fastest stickman in Kota Garis.",
+  "tagged": "[calm] Quarterfinal. Kilat, the fastest stickman in Kota Garis."
+ },
+ {
+  "id": "s1e12_02",
+  "episode": 12,
+  "line": 2,
+  "time": 19.0,
+  "text": "His opponent: Gerigi, Raja Coret's bodyguard.",
+  "tagged": "[calm] His opponent: Gerigi, Raja Coret's bodyguard."
+ },
+ {
+  "id": "s1e12_03",
+  "episode": 12,
+  "line": 3,
+  "time": 22.8,
+  "text": "In the royal box, someone was smiling.",
+  "tagged": "[mysterious] In the royal box, someone was smiling."
+ },
+ {
+  "id": "s1e12_04",
+  "episode": 12,
+  "line": 4,
+  "time": 30.0,
+  "text": "Kilat was winning. Easily.",
+  "tagged": "[confident] Kilat was winning. Easily."
+ },
+ {
+  "id": "s1e12_05",
+  "episode": 12,
+  "line": 5,
+  "time": 40.05,
+  "text": "The fastest stickman in Kota Garis... lost.",
+  "tagged": "[sad] The fastest stickman in Kota Garis... lost."
+ },
+ {
+  "id": "s1e12_06",
+  "episode": 12,
+  "line": 6,
+  "time": 45.65,
+  "text": "The sole had not torn. It had been cut.",
+  "tagged": "[sad] The sole had not torn. It had been cut."
+ },
+ {
+  "id": "s1e12_07",
+  "episode": 12,
+  "line": 7,
+  "time": 49.75,
+  "text": "Clean. Like scissors.",
+  "tagged": "[serious] Clean. Like scissors."
+ },
+ {
+  "id": "s1e12_08",
+  "episode": 12,
+  "line": 8,
+  "time": 53.45,
+  "text": "Jimmy held on. Kilat could not win this alone.",
+  "tagged": "[calm] Jimmy held on. Kilat could not win this alone."
+ },
+ {
+  "id": "s1e12_09",
+  "episode": 12,
+  "line": 9,
+  "time": 57.45,
+  "text": "Dodo fixed the shoe. It took four rolls of tape.",
+  "tagged": "[amused] Dodo fixed the shoe. It took four rolls of tape."
+ },
+ {
+  "id": "s1e12_10",
+  "episode": 12,
+  "line": 10,
+  "time": 63.0,
+  "text": "Once, Kilat had offered Jimmy his hand. Now it was Jimmy's turn.",
+  "tagged": "[calm] Once, Kilat had offered Jimmy his hand. Now it was Jimmy's turn."
+ },
+ {
+  "id": "s1e12_11",
+  "episode": 12,
+  "line": 11,
+  "time": 67.25,
+  "text": "Kilat was on Team Jimmy now.",
+  "tagged": "[warm] Kilat was on Team Jimmy now."
+ },
+ {
+  "id": "s1e12_12",
+  "episode": 12,
+  "line": 12,
+  "time": 70.85,
+  "text": "That night, Dodo drew a map.",
+  "tagged": "[calm] That night, Dodo drew a map."
+ },
+ {
+  "id": "s1e12_13",
+  "episode": 12,
+  "line": 13,
+  "time": 73.0,
+  "text": "Raja Coret's palace. The crown's secret was in there.",
+  "tagged": "[calm] Raja Coret's palace. The crown's secret was in there."
+ },
+ {
+  "id": "s1e12_14",
+  "episode": 12,
+  "line": 14,
+  "time": 76.05,
+  "text": "Two would go in. The fastest two.",
+  "tagged": "[calm] Two would go in. The fastest two."
+ },
+ {
+  "id": "s1e12_15",
+  "episode": 12,
+  "line": 15,
+  "time": 79.05,
+  "text": "Tomorrow night, they would break into the palace.",
+  "tagged": "[mysterious] Tomorrow night, they would break into the palace."
+ },
+ {
+  "id": "s1e13_01",
+  "episode": 13,
+  "line": 1,
+  "time": 13.75,
+  "text": "The next night. Raja Coret's palace.",
+  "tagged": "[calm] The next night. Raja Coret's palace."
+ },
+ {
+  "id": "s1e13_02",
+  "episode": 13,
+  "line": 2,
+  "time": 19.4,
+  "text": "Lili and Kilat went in alone. Fast, and quiet.",
+  "tagged": "[calm] Lili and Kilat went in alone. Fast, and quiet."
+ },
+ {
+  "id": "s1e13_03",
+  "episode": 13,
+  "line": 3,
+  "time": 25.2,
+  "text": "The wall was tall. The guards were awake.",
+  "tagged": "[calm] The wall was tall. The guards were awake."
+ },
+ {
+  "id": "s1e13_04",
+  "episode": 13,
+  "line": 4,
+  "time": 31.85,
+  "text": "Lili went over it. Kilat went up it.",
+  "tagged": "[calm] Lili went over it. Kilat went up it."
+ },
+ {
+  "id": "s1e13_05",
+  "episode": 13,
+  "line": 5,
+  "time": 44.2,
+  "text": "Not a sound.",
+  "tagged": "[calm] Not a sound."
+ },
+ {
+  "id": "s1e13_06",
+  "episode": 13,
+  "line": 6,
+  "time": 46.55,
+  "text": "Another guard. Another close call.",
+  "tagged": "[calm] Another guard. Another close call."
+ },
+ {
+  "id": "s1e13_07",
+  "episode": 13,
+  "line": 7,
+  "time": 49.95,
+  "text": "A heavy wooden door. Lili's hairpin did the rest.",
+  "tagged": "[calm] A heavy wooden door. Lili's hairpin did the rest."
+ },
+ {
+  "id": "s1e13_08",
+  "episode": 13,
+  "line": 8,
+  "time": 53.95,
+  "text": "Accessories. Hundreds of them.",
+  "tagged": "[calm] Accessories. Hundreds of them."
+ },
+ {
+  "id": "s1e13_09",
+  "episode": 13,
+  "line": 9,
+  "time": 57.55,
+  "text": "Every champion Raja Coret had ever beaten.",
+  "tagged": "[calm] Every champion Raja Coret had ever beaten."
+ },
+ {
+  "id": "s1e13_10",
+  "episode": 13,
+  "line": 10,
+  "time": 61.75,
+  "text": "Layang's arm guards were here too.",
+  "tagged": "[calm] Layang's arm guards were here too."
+ },
+ {
+  "id": "s1e13_11",
+  "episode": 13,
+  "line": 11,
+  "time": 65.15,
+  "text": "The ink was gone. Only the shapes were left.",
+  "tagged": "[calm] The ink was gone. Only the shapes were left."
+ },
+ {
+  "id": "s1e13_12",
+  "episode": 13,
+  "line": 12,
+  "time": 68.95,
+  "text": "They needed proof. Lili took the arm guards.",
+  "tagged": "[calm] They needed proof. Lili took the arm guards."
+ },
+ {
+  "id": "s1e13_13",
+  "episode": 13,
+  "line": 13,
+  "time": 72.55,
+  "text": "A pipe of stolen ink ran up the wall. Toward the throne room.",
+  "tagged": "[calm] A pipe of stolen ink ran up the wall. Toward the throne room."
+ },
+ {
+  "id": "s1e13_14",
+  "episode": 13,
+  "line": 14,
+  "time": 77.15,
+  "text": "Then Lili's foot touched a wire.",
+  "tagged": "[mysterious] Then Lili's foot touched a wire."
+ },
+ {
+  "id": "s1e13_15",
+  "episode": 13,
+  "line": 15,
+  "time": 79.55,
+  "text": "Above the door, a bell began to shake.",
+  "tagged": "[mysterious] Above the door, a bell began to shake."
+ },
+ {
+  "id": "s1e14_01",
+  "episode": 14,
+  "line": 1,
+  "time": 15.4,
+  "text": "Inside Raja Coret's palace, Lili and Kilat found the stolen accessories.",
+  "tagged": "[calm] Inside Raja Coret's palace, Lili and Kilat found the stolen accessories."
+ },
+ {
+  "id": "s1e14_02",
+  "episode": 14,
+  "line": 2,
+  "time": 19.55,
+  "text": "Every champion he had ever beaten.",
+  "tagged": "[calm] Every champion he had ever beaten."
+ },
+ {
+  "id": "s1e14_03",
+  "episode": 14,
+  "line": 3,
+  "time": 23.25,
+  "text": "Then Kilat stepped on the wrong tile.",
+  "tagged": "[calm] Then Kilat stepped on the wrong tile."
+ },
+ {
+  "id": "s1e14_04",
+  "episode": 14,
+  "line": 4,
+  "time": 26.05,
+  "text": "The alarm woke the whole palace.",
+  "tagged": "[dramatic] The alarm woke the whole palace."
+ },
+ {
+  "id": "s1e14_05",
+  "episode": 14,
+  "line": 5,
+  "time": 35.45,
+  "text": "For every guard they dropped, two more came running.",
+  "tagged": "[calm] For every guard they dropped, two more came running."
+ },
+ {
+  "id": "s1e14_06",
+  "episode": 14,
+  "line": 6,
+  "time": 38.55,
+  "text": "And the gate was closing.",
+  "tagged": "[serious] And the gate was closing."
+ },
+ {
+  "id": "s1e14_07",
+  "episode": 14,
+  "line": 7,
+  "time": 42.25,
+  "text": "Gorbo did not think twice.",
+  "tagged": "[excited] Gorbo did not think twice."
+ },
+ {
+  "id": "s1e14_08",
+  "episode": 14,
+  "line": 8,
+  "time": 45.45,
+  "text": "Go. His smile said everything.",
+  "tagged": "[warm] Go. His smile said everything."
+ },
+ {
+  "id": "s1e14_09",
+  "episode": 14,
+  "line": 9,
+  "time": 48.65,
+  "text": "Then he let go.",
+  "tagged": "[excited] Then he let go."
+ },
+ {
+  "id": "s1e14_10",
+  "episode": 14,
+  "line": 10,
+  "time": 52.9,
+  "text": "Alone, Gorbo turned around.",
+  "tagged": "[calm] Alone, Gorbo turned around."
+ },
+ {
+  "id": "s1e14_11",
+  "episode": 14,
+  "line": 11,
+  "time": 57.7,
+  "text": "Five guards. Then six. Then too many.",
+  "tagged": "[serious] Five guards. Then six. Then too many."
+ },
+ {
+  "id": "s1e14_12",
+  "episode": 14,
+  "line": 12,
+  "time": 62.45,
+  "text": "Gorbo went down. But his team was safe.",
+  "tagged": "[sad] Gorbo went down. But his team was safe."
+ },
+ {
+  "id": "s1e14_13",
+  "episode": 14,
+  "line": 13,
+  "time": 67.45,
+  "text": "Jimmy could only watch through the gate.",
+  "tagged": "[sad] Jimmy could only watch through the gate."
+ },
+ {
+  "id": "s1e14_14",
+  "episode": 14,
+  "line": 14,
+  "time": 74.8,
+  "text": "Deep in the palace dungeon, the champion came to look.",
+  "tagged": "[mysterious] Deep in the palace dungeon, the champion came to look."
+ },
+ {
+  "id": "s1e14_15",
+  "episode": 14,
+  "line": 15,
+  "time": 78.45,
+  "text": "One fighter down.",
+  "tagged": "[calm] One fighter down."
+ },
+ {
+  "id": "s1e15_01",
+  "episode": 15,
+  "line": 1,
+  "time": 17.05,
+  "text": "Semifinal day. The team was down to four.",
+  "tagged": "[calm] Semifinal day. The team was down to four."
+ },
+ {
+  "id": "s1e15_02",
+  "episode": 15,
+  "line": 2,
+  "time": 20.75,
+  "text": "Gorbo's seat stayed empty.",
+  "tagged": "[calm] Gorbo's seat stayed empty."
+ },
+ {
+  "id": "s1e15_03",
+  "episode": 15,
+  "line": 3,
+  "time": 25.85,
+  "text": "Bento stood up. This one was his.",
+  "tagged": "[calm] Bento stood up. This one was his."
+ },
+ {
+  "id": "s1e15_04",
+  "episode": 15,
+  "line": 4,
+  "time": 28.85,
+  "text": "Raja Coret had sent his own royal guard: Benteng.",
+  "tagged": "[calm] Raja Coret had sent his own royal guard: Benteng."
+ },
+ {
+  "id": "s1e15_05",
+  "episode": 15,
+  "line": 5,
+  "time": 33.45,
+  "text": "Bento had a plan. Three steps.",
+  "tagged": "[calm] Bento had a plan. Three steps."
+ },
+ {
+  "id": "s1e15_06",
+  "episode": 15,
+  "line": 6,
+  "time": 36.45,
+  "text": "Step one: let him charge.",
+  "tagged": "[calm] Step one: let him charge."
+ },
+ {
+  "id": "s1e15_07",
+  "episode": 15,
+  "line": 7,
+  "time": 40.5,
+  "text": "Knees first. A shield only covers the front.",
+  "tagged": "[calm] Knees first. A shield only covers the front."
+ },
+ {
+  "id": "s1e15_08",
+  "episode": 15,
+  "line": 8,
+  "time": 46.95,
+  "text": "Step two: let him miss.",
+  "tagged": "[calm] Step two: let him miss."
+ },
+ {
+  "id": "s1e15_09",
+  "episode": 15,
+  "line": 9,
+  "time": 50.9,
+  "text": "His shield was stuck. Nothing left to hide behind.",
+  "tagged": "[calm] His shield was stuck. Nothing left to hide behind."
+ },
+ {
+  "id": "s1e15_10",
+  "episode": 15,
+  "line": 10,
+  "time": 57.35,
+  "text": "Step three: Blue Line Spin.",
+  "tagged": "[excited] Step three: Blue Line Spin."
+ },
+ {
+  "id": "s1e15_11",
+  "episode": 15,
+  "line": 11,
+  "time": 66.55,
+  "text": "Three steps. Bento won, then fell asleep standing up.",
+  "tagged": "[amused] Three steps. Bento won, then fell asleep standing up."
+ },
+ {
+  "id": "s1e15_12",
+  "episode": 15,
+  "line": 12,
+  "time": 71.2,
+  "text": "Meanwhile, in the palace dungeon...",
+  "tagged": "[mysterious] Meanwhile, in the palace dungeon..."
+ },
+ {
+  "id": "s1e15_13",
+  "episode": 15,
+  "line": 13,
+  "time": 74.8,
+  "text": "Gorbo found a crack in the wall.",
+  "tagged": "[calm] Gorbo found a crack in the wall."
+ },
+ {
+  "id": "s1e15_14",
+  "episode": 15,
+  "line": 14,
+  "time": 78.05,
+  "text": "And he smiled.",
+  "tagged": "[mysterious] And he smiled."
+ },
+ {
+  "id": "s1e16_01",
+  "episode": 16,
+  "line": 1,
+  "time": 18.25,
+  "text": "Final day. Gorbo was still locked in the palace dungeon.",
+  "tagged": "[serious] Final day. Gorbo was still locked in the palace dungeon."
+ },
+ {
+  "id": "s1e16_02",
+  "episode": 16,
+  "line": 2,
+  "time": 24.05,
+  "text": "The bars were iron. The wall was only stone.",
+  "tagged": "[calm] The bars were iron. The wall was only stone."
+ },
+ {
+  "id": "s1e16_03",
+  "episode": 16,
+  "line": 3,
+  "time": 32.6,
+  "text": "Try one.",
+  "tagged": "[dramatic] Try one."
+ },
+ {
+  "id": "s1e16_04",
+  "episode": 16,
+  "line": 4,
+  "time": 38.3,
+  "text": "Try two.",
+  "tagged": "[dramatic] Try two."
+ },
+ {
+  "id": "s1e16_05",
+  "episode": 16,
+  "line": 5,
+  "time": 43.8,
+  "text": "The wall cracked. So did his sense of direction.",
+  "tagged": "[amused] The wall cracked. So did his sense of direction."
+ },
+ {
+  "id": "s1e16_06",
+  "episode": 16,
+  "line": 6,
+  "time": 48.5,
+  "text": "Try three.",
+  "tagged": "[dramatic] Try three."
+ },
+ {
+  "id": "s1e16_07",
+  "episode": 16,
+  "line": 7,
+  "time": 56.15,
+  "text": "Dizzy, but free. And the final was about to begin.",
+  "tagged": "[calm] Dizzy, but free. And the final was about to begin."
+ },
+ {
+  "id": "s1e16_08",
+  "episode": 16,
+  "line": 8,
+  "time": 61.55,
+  "text": "At the arena, the team waited for a fighter who could not come.",
+  "tagged": "[calm] At the arena, the team waited for a fighter who could not come."
+ },
+ {
+  "id": "s1e16_09",
+  "episode": 16,
+  "line": 9,
+  "time": 68.35,
+  "text": "Gorbo was back. Just in time for the final.",
+  "tagged": "[warm] Gorbo was back. Just in time for the final."
+ },
+ {
+  "id": "s1e16_10",
+  "episode": 16,
+  "line": 10,
+  "time": 75.75,
+  "text": "In the royal box, Raja Coret was not smiling anymore.",
+  "tagged": "[mysterious] In the royal box, Raja Coret was not smiling anymore."
+ },
+ {
+  "id": "s1e16_11",
+  "episode": 16,
+  "line": 11,
+  "time": 79.35,
+  "text": "Tonight, he would win the final himself.",
+  "tagged": "[serious] Tonight, he would win the final himself."
+ },
+ {
+  "id": "s1e17_01",
+  "episode": 17,
+  "line": 1,
+  "time": 13.65,
+  "text": "The final. Jimmy against the champion of ten years.",
+  "tagged": "[calm] The final. Jimmy against the champion of ten years."
+ },
+ {
+  "id": "s1e17_02",
+  "episode": 17,
+  "line": 2,
+  "time": 18.65,
+  "text": "Win, and Mimi's warung is saved.",
+  "tagged": "[warm] Win, and Mimi's warung is saved."
+ },
+ {
+  "id": "s1e17_03",
+  "episode": 17,
+  "line": 3,
+  "time": 31.05,
+  "text": "Ten years undefeated. He had never needed to try.",
+  "tagged": "[calm] Ten years undefeated. He had never needed to try."
+ },
+ {
+  "id": "s1e17_04",
+  "episode": 17,
+  "line": 4,
+  "time": 37.45,
+  "text": "Then the crown began to glow.",
+  "tagged": "[serious] Then the crown began to glow."
+ },
+ {
+  "id": "s1e17_05",
+  "episode": 17,
+  "line": 5,
+  "time": 41.25,
+  "text": "Every hit fed the crown. Ink drained from Jimmy's scarf.",
+  "tagged": "[sad] Every hit fed the crown. Ink drained from Jimmy's scarf."
+ },
+ {
+  "id": "s1e17_06",
+  "episode": 17,
+  "line": 6,
+  "time": 47.25,
+  "text": "Pink. Then paler.",
+  "tagged": "[sad] Pink. Then paler."
+ },
+ {
+  "id": "s1e17_07",
+  "episode": 17,
+  "line": 7,
+  "time": 55.3,
+  "text": "Dodo had warned them. The crown was stealing soul ink.",
+  "tagged": "[sad] Dodo had warned them. The crown was stealing soul ink."
+ },
+ {
+  "id": "s1e17_08",
+  "episode": 17,
+  "line": 8,
+  "time": 62.1,
+  "text": "His scarf was almost white. And he was still standing.",
+  "tagged": "[sad] His scarf was almost white. And he was still standing."
+ },
+ {
+  "id": "s1e17_09",
+  "episode": 17,
+  "line": 9,
+  "time": 70.55,
+  "text": "Round one belonged to the crown.",
+  "tagged": "[serious] Round one belonged to the crown."
+ },
+ {
+  "id": "s1e18_01",
+  "episode": 18,
+  "line": 1,
+  "time": 13.85,
+  "text": "Round two. The crown was still hungry.",
+  "tagged": "[serious] Round two. The crown was still hungry."
+ },
+ {
+  "id": "s1e18_02",
+  "episode": 18,
+  "line": 2,
+  "time": 18.45,
+  "text": "Every block cost him more ink.",
+  "tagged": "[calm] Every block cost him more ink."
+ },
+ {
+  "id": "s1e18_03",
+  "episode": 18,
+  "line": 3,
+  "time": 30.0,
+  "text": "The referee began to count.",
+  "tagged": "[serious] The referee began to count."
+ },
+ {
+  "id": "s1e18_04",
+  "episode": 18,
+  "line": 4,
+  "time": 33.75,
+  "text": "Jimmy could not feel his arms. His scarf was almost white.",
+  "tagged": "[sad] Jimmy could not feel his arms. His scarf was almost white."
+ },
+ {
+  "id": "s1e18_05",
+  "episode": 18,
+  "line": 5,
+  "time": 38.4,
+  "text": "Mimi stood up first.",
+  "tagged": "[warm] Mimi stood up first."
+ },
+ {
+  "id": "s1e18_06",
+  "episode": 18,
+  "line": 6,
+  "time": 42.4,
+  "text": "Then his friends.",
+  "tagged": "[warm] Then his friends."
+ },
+ {
+  "id": "s1e18_07",
+  "episode": 18,
+  "line": 7,
+  "time": 48.0,
+  "text": "Then the whole city.",
+  "tagged": "[dramatic] Then the whole city."
+ },
+ {
+  "id": "s1e18_08",
+  "episode": 18,
+  "line": 8,
+  "time": 51.95,
+  "text": "Every accessory in the stands, raised for one stickman.",
+  "tagged": "[calm] Every accessory in the stands, raised for one stickman."
+ },
+ {
+  "id": "s1e18_09",
+  "episode": 18,
+  "line": 9,
+  "time": 58.35,
+  "text": "Every color in Kota Garis was for him.",
+  "tagged": "[warm] Every color in Kota Garis was for him."
+ },
+ {
+  "id": "s1e18_10",
+  "episode": 18,
+  "line": 10,
+  "time": 65.2,
+  "text": "Jimmy got up.",
+  "tagged": "[dramatic] Jimmy got up."
+ },
+ {
+  "id": "s1e18_11",
+  "episode": 18,
+  "line": 11,
+  "time": 70.15,
+  "text": "And the steam came back. Red.",
+  "tagged": "[excited] And the steam came back. Red."
+ },
+ {
+  "id": "s1e19_01",
+  "episode": 19,
+  "line": 1,
+  "time": 13.85,
+  "text": "The crown pulled. This time, the ink did not come.",
+  "tagged": "[serious] The crown pulled. This time, the ink did not come."
+ },
+ {
+  "id": "s1e19_02",
+  "episode": 19,
+  "line": 2,
+  "time": 18.45,
+  "text": "It belonged to everyone who believed in him.",
+  "tagged": "[calm] It belonged to everyone who believed in him."
+ },
+ {
+  "id": "s1e19_03",
+  "episode": 19,
+  "line": 3,
+  "time": 26.25,
+  "text": "For the first time in ten years, the champion stepped back.",
+  "tagged": "[serious] For the first time in ten years, the champion stepped back."
+ },
+ {
+  "id": "s1e19_04",
+  "episode": 19,
+  "line": 4,
+  "time": 31.95,
+  "text": "Raja Coret poured everything into the crown.",
+  "tagged": "[serious] Raja Coret poured everything into the crown."
+ },
+ {
+  "id": "s1e19_05",
+  "episode": 19,
+  "line": 5,
+  "time": 38.05,
+  "text": "He raised his fist for the last time.",
+  "tagged": "[excited] He raised his fist for the last time."
+ },
+ {
+  "id": "s1e19_06",
+  "episode": 19,
+  "line": 6,
+  "time": 41.45,
+  "text": "Kota Garis did not lower its colors.",
+  "tagged": "[calm] Kota Garis did not lower its colors."
+ },
+ {
+  "id": "s1e19_07",
+  "episode": 19,
+  "line": 7,
+  "time": 44.7,
+  "text": "The steam turned red.",
+  "tagged": "[excited] The steam turned red."
+ },
+ {
+  "id": "s1e19_08",
+  "episode": 19,
+  "line": 8,
+  "time": 48.05,
+  "text": "Full steam.",
+  "tagged": "[dramatic] Full steam."
+ },
+ {
+  "id": "s1e19_09",
+  "episode": 19,
+  "line": 9,
+  "time": 54.55,
+  "text": "The crown shattered into a hundred gold pieces.",
+  "tagged": "[excited] The crown shattered into a hundred gold pieces."
+ },
+ {
+  "id": "s1e19_10",
+  "episode": 19,
+  "line": 10,
+  "time": 61.8,
+  "text": "Ten years of stolen ink went home.",
+  "tagged": "[warm] Ten years of stolen ink went home."
+ },
+ {
+  "id": "s1e19_11",
+  "episode": 19,
+  "line": 11,
+  "time": 66.35,
+  "text": "Every color returned to its owner.",
+  "tagged": "[warm] Every color returned to its owner."
+ },
+ {
+  "id": "s1e19_12",
+  "episode": 19,
+  "line": 12,
+  "time": 71.75,
+  "text": "Kota Garis had a new champion.",
+  "tagged": "[warm] Kota Garis had a new champion."
+ },
+ {
+  "id": "s1e19_13",
+  "episode": 19,
+  "line": 13,
+  "time": 75.35,
+  "text": "But one piece of the crown was missing.",
+  "tagged": "[calm] But one piece of the crown was missing."
+ },
+ {
+  "id": "s1e20_01",
+  "episode": 20,
+  "line": 1,
+  "time": 13.3,
+  "text": "One thousand ink coins. Exactly enough.",
+  "tagged": "[calm] One thousand ink coins. Exactly enough."
+ },
+ {
+  "id": "s1e20_02",
+  "episode": 20,
+  "line": 2,
+  "time": 21.25,
+  "text": "Mimi's warung was saved.",
+  "tagged": "[warm] Mimi's warung was saved."
+ },
+ {
+  "id": "s1e20_03",
+  "episode": 20,
+  "line": 3,
+  "time": 24.1,
+  "text": "Everyone came.",
+  "tagged": "[warm] Everyone came."
+ },
+ {
+  "id": "s1e20_04",
+  "episode": 20,
+  "line": 4,
+  "time": 33.7,
+  "text": "Even the referee.",
+  "tagged": "[amused] Even the referee."
+ },
+ {
+  "id": "s1e20_05",
+  "episode": 20,
+  "line": 5,
+  "time": 36.65,
+  "text": "That evening, the whole team ate at Mimi's. On the house.",
+  "tagged": "[warm] That evening, the whole team ate at Mimi's. On the house."
+ },
+ {
+  "id": "s1e20_06",
+  "episode": 20,
+  "line": 6,
+  "time": 42.65,
+  "text": "Bento fell asleep in his soup. Nobody was surprised.",
+  "tagged": "[amused] Bento fell asleep in his soup. Nobody was surprised."
+ },
+ {
+  "id": "s1e20_07",
+  "episode": 20,
+  "line": 7,
+  "time": 49.05,
+  "text": "Rivals at the start of the tournament.",
+  "tagged": "[calm] Rivals at the start of the tournament."
+ },
+ {
+  "id": "s1e20_08",
+  "episode": 20,
+  "line": 8,
+  "time": 54.1,
+  "text": "Friends at the end of it.",
+  "tagged": "[warm] Friends at the end of it."
+ },
+ {
+  "id": "s1e20_09",
+  "episode": 20,
+  "line": 9,
+  "time": 59.05,
+  "text": "Far above the party, someone was looking for a missing piece.",
+  "tagged": "[mysterious] Far above the party, someone was looking for a missing piece."
+ },
+ {
+  "id": "s1e20_10",
+  "episode": 20,
+  "line": 10,
+  "time": 65.65,
+  "text": "The last piece of the crown.",
+  "tagged": "[mysterious] The last piece of the crown."
+ },
+ {
+  "id": "s1e20_11",
+  "episode": 20,
+  "line": 11,
+  "time": 71.25,
+  "text": "Season 1 ends. The ink war begins.",
+  "tagged": "[serious] Season 1 ends. The ink war begins."
+ }
+]
